@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WhatsApp Voice Search Clone</title>
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h2>WhatsApp</h2>
+    <div class="header-icons">
+      <i class="fa-solid fa-camera"></i>
+      <i class="fa-solid fa-ellipsis-vertical"></i>
+    </div>
+  </div>
+
+  <!-- SEARCH -->
+  <div class="search-area">
+    <div class="search-box">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search or start new chat"
+      />
+    </div>
+    <button class="mic-btn" id="micBtn">
+      <i class="fa-solid fa-microphone"></i>
+    </button>
+  </div>
+
+  <!-- CONTACTS -->
+  <div class="contacts" id="contactsContainer">
+  </div>
+
+  <!-- BOTTOM NAV -->
+  <div class="bottom-nav">
+    <div class="nav-item active">
+      <i class="fa-solid fa-comment"></i>
+      <span>Chats</span>
+    </div>
+    <div class="nav-item">
+      <i class="fa-solid fa-circle-notch"></i>
+      <span>Updates</span>
+    </div>
+    <div class="nav-item">
+      <i class="fa-solid fa-phone"></i>
+      <span>Calls</span>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
